@@ -1,0 +1,8 @@
+0,0,0,1 - Black, Black, Black, & White
+1,5,1,1 - White, Temple Curtain Purple, White, & White
+3,3,0,1 - Cherry Red, Cherry Red, Black, & White
+1,22,1,1 - White, Classic Red, White, & White
+1,35,1,1 - White, Anthracite Grey Poly, White, & White
+1,44,1,1 - White, Green, White, & White
+1,53,1,1 - White, Surf Blue, White, & White
+1,57,1,1 - White, Bisque Frost Poly, White, & White

@@ -1,0 +1,9 @@
+Emoji:
+!Activity - The activity category
+!AnimalsNature - The animals and nature category
+!Flags - The flags category
+!FoodDrink - The food and drink category
+!Objects - The objects category
+!SmileysPeople - The smileys and people category
+!Symbols - The symbols category
+!TravelPlaces - The travel and places category

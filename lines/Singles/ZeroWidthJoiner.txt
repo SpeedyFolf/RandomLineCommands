@@ -1,0 +1,1 @@
+ZWJ stands for Zero-Width Joiner which is a Unicode character that joins two or more other characters together in sequence to create a new emoji. It is not an emoji and has no appearance by itself. This is an invisible character when used alone.

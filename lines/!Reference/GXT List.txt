@@ -1,0 +1,19 @@
+--> --> --> --> https://github.com/ThirteenAG/GTA-One-Liners/tree/master/plugins/data/text <-- <-- <-- <--
+https://public.sannybuilder.com/GXT/GTA1.text
+https://public.sannybuilder.com/GXT/GTA2.text
+https://public.sannybuilder.com/GXT/GTA3.text
+https://public.sannybuilder.com/GXT/GTACTW.text
+https://public.sannybuilder.com/GXT/GTAIV.text
+https://public.sannybuilder.com/GXT/GTALCS.text
+https://public.sannybuilder.com/GXT/GTASA.text
+https://public.sannybuilder.com/GXT/GTAV.text
+https://public.sannybuilder.com/GXT/GTAVC.text
+https://public.sannybuilder.com/GXT/GTAVCS.text
+https://public.sannybuilder.com/GXT/MANHUNT.text
+https://public.sannybuilder.com/GXT/MANHUNT2.text
+https://public.sannybuilder.com/GXT/TBOGT.text
+https://public.sannybuilder.com/GXT/TLAD.text
+https://public.sannybuilder.com/GXT/old/GTALCS.text
+https://public.sannybuilder.com/GXT/old/GTASA.text
+https://public.sannybuilder.com/GXT/old/GTAVC.text
+https://public.sannybuilder.com/GXT/old/GTAVCS.text

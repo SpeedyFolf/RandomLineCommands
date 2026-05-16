@@ -1,0 +1,2 @@
+# Auto-detect text files and ensure they are normalised to LF
+* text=auto eol=lf

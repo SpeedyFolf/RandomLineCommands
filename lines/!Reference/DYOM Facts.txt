@@ -1,0 +1,1 @@
+If you have enemies in an interior, leave the interior, then go back inside and kill them, they will still be standing up and the mission won't progress.
