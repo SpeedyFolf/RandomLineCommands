@@ -4,20 +4,40 @@ var fs = require("fs");
 var _ = require("lodash");
 var irc = require("tmi.js");
 
-/* --- GLOBAL ERROR CATCHING --- */
+/* --- GLOBAL ERROR CATCHING WITH A 1GB SAFETY BRAKE --- */
 // This stops Node from dying and closing your terminal tab!
+function safeAppendLog(filename, message) {
+	const ONE_GB = 1024 * 1024 * 1024; // 1,073,741,824 bytes
+
+	try {
+		// Check if the file exists and get its size
+		if (fs.existsSync(filename)) {
+			const stats = fs.statSync(filename);
+			if (stats.size >= ONE_GB) {
+				// If it's already full, stop appending completely so your drive doesn't fill up
+				console.error(`WARN: Log file ${filename} has reached the 1GB limit. Logging suspended.`);
+				return;
+			}
+		}
+
+		// If it's safe and under 1GB, write to it
+		fs.appendFileSync(filename, message);
+	} catch (e) {
+		console.error("Failed to write to log file:", e);
+	}
+}
+
 process.on('uncaughtException', (err) => {
 	const msg = `[${new Date().toLocaleString()}] CRASH PREVENTED (Uncaught Exception): ${err.stack || err}\n`;
 	console.error(msg);
-	fs.appendFileSync('crash.log', msg);
+	safeAppendLog('crash.log', msg);
 });
 
 process.on('unhandledRejection', (reason, promise) => {
 	const msg = `[${new Date().toLocaleString()}] CRASH PREVENTED (Unhandled Promise): ${reason}\n`;
 	console.error(msg);
-	fs.appendFileSync('crash.log', msg);
+	safeAppendLog('crash.log', msg);
 });
-/* ------------------------------ */
 
 /* Single line commands */
 var commandscommandfile = "./lines/Singles/Commands.txt";
