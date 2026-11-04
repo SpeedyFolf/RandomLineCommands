@@ -6,265 +6,266 @@
 🏳️‍🌈 Rainbow Flag
 🏳️‍⚧️ Transgender Flag
 🏴‍☠️ Pirate Flag
-🇦🇨 Flag: Ascension Island
-🇦🇩 Flag: Andorra
-🇦🇪 Flag: United Arab Emirates
-🇦🇫 Flag: Afghanistan
-🇦🇬 Flag: Antigua & Barbuda
-🇦🇮 Flag: Anguilla
-🇦🇱 Flag: Albania
-🇦🇲 Flag: Armenia
+🇺🇳 Flag: United Nations
 🇦🇴 Flag: Angola
-🇦🇶 Flag: Antarctica
-🇦🇷 Flag: Argentina
-* 🇦🇸 Flag: American Samoa
-🇦🇹 Flag: Austria
-🇦🇺 Flag: Australia
-🇦🇼 Flag: Aruba
-🇦🇽 Flag: Åland Islands
-🇦🇿 Flag: Azerbaijan
-🇧🇦 Flag: Bosnia & Herzegovina
-🇧🇧 Flag: Barbados
-🇧🇩 Flag: Bangladesh
-🇧🇪 Flag: Belgium
 🇧🇫 Flag: Burkina Faso
-🇧🇬 Flag: Bulgaria
-🇧🇭 Flag: Bahrain
 🇧🇮 Flag: Burundi
 🇧🇯 Flag: Benin
-🇧🇱 Flag: St. Barthélemy
-🇧🇲 Flag: Bermuda
-🇧🇳 Flag: Brunei
-🇧🇴 Flag: Bolivia
-🇧🇶 Flag: Caribbean Netherlands
-🇧🇷 Flag: Brazil
-🇧🇸 Flag: The Bahamas
-🇧🇹 Flag: Bhutan
-🇧🇻 Flag: Bouvet Island
 🇧🇼 Flag: Botswana
-🇧🇾 Flag: Belarus
-🇧🇿 Flag: Belize
-🇨🇦 Flag: Canada
-🇨🇨 Flag: Cocos (Keeling) Islands
 🇨🇩 Flag: Congo - Kinshasa
 🇨🇫 Flag: Central African Republic
 🇨🇬 Flag: Congo - Brazzaville
-🇨🇭 Flag: Switzerland
 🇨🇮 Flag: Ivory Coast / Côte d’Ivoire
-🇨🇰 Flag: Cook Islands
-🇨🇱 Flag: Chile
 🇨🇲 Flag: Cameroon
-🇨🇳 Flag: China
-🇨🇴 Flag: Colombia
-🇨🇵 Flag: Clipperton Island
-🇨🇷 Flag: Costa Rica
-🇨🇺 Flag: Cuba
 🇨🇻 Flag: Cape Verde
-🇨🇼 Flag: Curaçao
-🇨🇽 Flag: Christmas Island
-🇨🇾 Flag: Cyprus
-🇨🇿 Flag: Czechia
-🇩🇪 Flag: Germany
-🇩🇬 Flag: Diego Garcia
 🇩🇯 Flag: Djibouti
-🇩🇰 Flag: Denmark
-🇩🇲 Flag: Dominica
-🇩🇴 Flag: Dominican Republic
 🇩🇿 Flag: Algeria
-🇪🇦 Flag: Ceuta & Melilla
-🇪🇨 Flag: Ecuador
-🇪🇪 Flag: Estonia
 🇪🇬 Flag: Egypt
 🇪🇭 Flag: Western Sahara
 🇪🇷 Flag: Eritrea
-🇪🇸 Flag: Spain
 🇪🇹 Flag: Ethiopia
-🇪🇺 Flag: European Union
-🇫🇮 Flag: Finland
-🇫🇯 Flag: Fiji
-🇫🇰 Flag: Falkland Islands
-🇫🇲 Flag: Micronesia
-🇫🇴 Flag: Faroe Islands
-🇫🇷 Flag: France
 🇬🇦 Flag: Gabon
-🇬🇧 Flag: United Kingdom
-🇬🇩 Flag: Grenada
-🇬🇪 Flag: Georgia
-🇬🇫 Flag: French Guiana
-🇬🇬 Flag: Guernsey
 🇬🇭 Flag: Ghana
-🇬🇮 Flag: Gibraltar
-🇬🇱 Flag: Greenland
-🇬🇲 Flag: The Gambia
+🇬🇲 Flag: Gambia
 🇬🇳 Flag: Guinea
-🇬🇵 Flag: Guadeloupe
 🇬🇶 Flag: Equatorial Guinea
-🇬🇷 Flag: Greece
-🇬🇸 Flag: South Georgia & South Sandwich Islands
-🇬🇹 Flag: Guatemala
-* 🇬🇺 Flag: Guam
 🇬🇼 Flag: Guinea-Bissau
-🇬🇾 Flag: Guyana
-🇭🇰 Flag: Hong Kong SAR China
-🇭🇲 Flag: Heard & McDonald Islands
-🇭🇳 Flag: Honduras
-🇭🇷 Flag: Croatia
-🇭🇹 Flag: Haiti
-🇭🇺 Flag: Hungary
-🇮🇨 Flag: Canary Islands
-🇮🇩 Flag: Indonesia
-🇮🇪 Flag: Ireland
-🇮🇱 Flag: Israel
-🇮🇲 Flag: Isle of Man
-🇮🇳 Flag: India
-🇮🇴 Flag: British Indian Ocean Territory
-🇮🇶 Flag: Iraq
-🇮🇷 Flag: Iran
-🇮🇸 Flag: Iceland
-🇮🇹 Flag: Italy
-🇯🇪 Flag: Jersey
-🇯🇲 Flag: Jamaica
-🇯🇴 Flag: Jordan
-🇯🇵 Flag: Japan
 🇰🇪 Flag: Kenya
-🇰🇬 Flag: Kyrgyzstan
-🇰🇭 Flag: Cambodia
-🇰🇮 Flag: Kiribati
 🇰🇲 Flag: Comoros
-🇰🇳 Flag: St. Kitts & Nevis
-🇰🇵 Flag: North Korea
-🇰🇷 Flag: South Korea
-🇰🇼 Flag: Kuwait
-🇰🇾 Flag: Cayman Islands
-🇰🇿 Flag: Kazakhstan
-🇱🇦 Flag: Laos
-🇱🇧 Flag: Lebanon
-🇱🇨 Flag: St. Lucia
-🇱🇮 Flag: Liechtenstein
-🇱🇰 Flag: Sri Lanka
 🇱🇷 Flag: Liberia
 🇱🇸 Flag: Lesotho
-🇱🇹 Flag: Lithuania
-🇱🇺 Flag: Luxembourg
-🇱🇻 Flag: Latvia
 🇱🇾 Flag: Libya
 🇲🇦 Flag: Morocco
-🇲🇨 Flag: Monaco
-🇲🇩 Flag: Moldova
-🇲🇪 Flag: Montenegro
-🇲🇫 Flag: St. Martin
 🇲🇬 Flag: Madagascar
-🇲🇭 Flag: Marshall Islands
-🇲🇰 Flag: North Macedonia
 🇲🇱 Flag: Mali
-🇲🇲 Flag: Myanmar (Burma)
-🇲🇳 Flag: Mongolia
-🇲🇴 Flag: Macao SAR China
-* 🇲🇵 Flag: Northern Mariana Islands
-🇲🇶 Flag: Martinique
 🇲🇷 Flag: Mauritania
-🇲🇸 Flag: Montserrat
-🇲🇹 Flag: Malta
 🇲🇺 Flag: Mauritius
-🇲🇻 Flag: Maldives
 🇲🇼 Flag: Malawi
-🇲🇽 Flag: Mexico
-🇲🇾 Flag: Malaysia
 🇲🇿 Flag: Mozambique
 🇳🇦 Flag: Namibia
-🇳🇨 Flag: New Caledonia
 🇳🇪 Flag: Niger
-🇳🇫 Flag: Norfolk Island
 🇳🇬 Flag: Nigeria
-🇳🇮 Flag: Nicaragua
-🇳🇱 Flag: Netherlands
-🇳🇴 Flag: Norway
-🇳🇵 Flag: Nepal
-🇳🇷 Flag: Nauru
-🇳🇺 Flag: Niue
-🇳🇿 Flag: New Zealand
-🇴🇲 Flag: Oman
-🇵🇦 Flag: Panama
-🇵🇪 Flag: Peru
-🇵🇫 Flag: French Polynesia
-🇵🇬 Flag: Papua New Guinea
-🇵🇭 Flag: Philippines
-🇵🇰 Flag: Pakistan
-🇵🇱 Flag: Poland
-🇵🇲 Flag: St. Pierre & Miquelon
-🇵🇳 Flag: Pitcairn Islands
-* 🇵🇷 Flag: Puerto Rico
-🇵🇸 Flag: Palestinian Territories
-🇵🇹 Flag: Portugal
-🇵🇼 Flag: Palau
-🇵🇾 Flag: Paraguay
-🇶🇦 Flag: Qatar
-🇷🇪 Flag: Réunion
-🇷🇴 Flag: Romania
-🇷🇸 Flag: Serbia
-🇷🇺 Flag: Russia
 🇷🇼 Flag: Rwanda
-🇸🇦 Flag: Saudi Arabia
-🇸🇧 Flag: Solomon Islands
 🇸🇨 Flag: Seychelles
 🇸🇩 Flag: Sudan
-🇸🇪 Flag: Sweden
-🇸🇬 Flag: Singapore
-🇸🇭 Flag: St. Helena
-🇸🇮 Flag: Slovenia
-🇸🇯 Flag: Svalbard & Jan Mayen
-🇸🇰 Flag: Slovakia
 🇸🇱 Flag: Sierra Leone
-🇸🇲 Flag: San Marino
 🇸🇳 Flag: Senegal
 🇸🇴 Flag: Somalia
-🇸🇷 Flag: Suriname
 🇸🇸 Flag: South Sudan
-🇸🇹 Flag: São Tomé & Príncipe
-🇸🇻 Flag: El Salvador
-🇸🇽 Flag: Sint Maarten
-🇸🇾 Flag: Syria
 🇸🇿 Flag: Eswatini
-🇹🇦 Flag: Tristan Da Cunha
-🇹🇨 Flag: Turks & Caicos Islands
 🇹🇩 Flag: Chad
-🇹🇫 Flag: French Southern Territories
 🇹🇬 Flag: Togo
-🇹🇭 Flag: Thailand
-🇹🇯 Flag: Tajikistan
-🇹🇰 Flag: Tokelau
-🇹🇱 Flag: Timor-Leste
-🇹🇲 Flag: Turkmenistan
 🇹🇳 Flag: Tunisia
-🇹🇴 Flag: Tonga
-🇹🇷 Flag: Turkey / Türkiye
-🇹🇹 Flag: Trinidad & Tobago
-🇹🇻 Flag: Tuvalu
-🇹🇼 Flag: Taiwan
 🇹🇿 Flag: Tanzania
-🇺🇦 Flag: Ukraine
 🇺🇬 Flag: Uganda
-* 🇺🇲 Flag: U.S. Outlying Islands
-🇺🇳 Flag: United Nations
-🇺🇸 Flag: United States
-🇺🇾 Flag: Uruguay
-🇺🇿 Flag: Uzbekistan
-🇻🇦 Flag: Vatican City / Holy See
-🇻🇨 Flag: St. Vincent & Grenadines
-🇻🇪 Flag: Venezuela
-🇻🇬 Flag: British Virgin Islands
-* 🇻🇮 Flag: U.S. Virgin Islands
-🇻🇳 Flag: Vietnam
-🇻🇺 Flag: Vanuatu
-🇼🇫 Flag: Wallis & Futuna
-🇼🇸 Flag: Samoa
-🇽🇰 Flag: Kosovo
-🇾🇪 Flag: Yemen
-🇾🇹 Flag: Mayotte
 🇿🇦 Flag: South Africa
 🇿🇲 Flag: Zambia
 🇿🇼 Flag: Zimbabwe
+🇦🇬 Flag: Antigua & Barbuda
+🇦🇮 Flag: Anguilla
+🇦🇷 Flag: Argentina
+🇦🇼 Flag: Aruba
+🇧🇧 Flag: Barbados
+🇧🇱 Flag: St. Barthélemy
+🇧🇲 Flag: Bermuda
+🇧🇴 Flag: Bolivia
+🇧🇶 Flag: Caribbean Netherlands
+🇧🇷 Flag: Brazil
+🇧🇸 Flag: Bahamas
+🇧🇿 Flag: Belize
+🇨🇦 Flag: Canada
+🇨🇱 Flag: Chile
+🇨🇴 Flag: Colombia
+🇨🇷 Flag: Costa Rica
+🇨🇺 Flag: Cuba
+🇨🇼 Flag: Curaçao
+🇩🇲 Flag: Dominica
+🇩🇴 Flag: Dominican Republic
+🇪🇨 Flag: Ecuador
+🇫🇰 Flag: Falkland Islands
+🇬🇩 Flag: Grenada
+🇬🇫 Flag: French Guiana
+🇬🇵 Flag: Guadeloupe
+🇬🇹 Flag: Guatemala
+🇬🇾 Flag: Guyana
+🇭🇳 Flag: Honduras
+🇭🇹 Flag: Haiti
+🇯🇲 Flag: Jamaica
+🇰🇳 Flag: St. Kitts & Nevis
+🇰🇾 Flag: Cayman Islands
+🇱🇨 Flag: St. Lucia
+🇲🇫 Flag: St. Martin
+🇲🇶 Flag: Martinique
+🇲🇸 Flag: Montserrat
+🇲🇽 Flag: Mexico
+🇳🇮 Flag: Nicaragua
+🇵🇦 Flag: Panama
+🇵🇪 Flag: Peru
+🇵🇲 Flag: St. Pierre & Miquelon
+* 🇵🇷 Flag: Puerto Rico
+🇵🇾 Flag: Paraguay
+🇸🇷 Flag: Suriname
+🇸🇻 Flag: El Salvador
+🇸🇽 Flag: Sint Maarten
+🇹🇨 Flag: Turks & Caicos Islands
+🇹🇹 Flag: Trinidad & Tobago
+🇺🇸 Flag: United States
+🇺🇾 Flag: Uruguay
+🇻🇪 Flag: Venezuela
+🇻🇬 Flag: British Virgin Islands
+* 🇻🇮 Flag: U.S. Virgin Islands
+🇦🇪 Flag: United Arab Emirates
+🇦🇫 Flag: Afghanistan
+🇦🇿 Flag: Azerbaijan
+🇧🇩 Flag: Bangladesh
+🇧🇭 Flag: Bahrain
+🇧🇳 Flag: Brunei
+🇧🇹 Flag: Bhutan
+🇨🇳 Flag: China
+🇭🇰 Flag: Hong Kong SAR China
+🇮🇩 Flag: Indonesia
+🇮🇱 Flag: Israel
+🇮🇳 Flag: India
+🇮🇶 Flag: Iraq
+🇮🇷 Flag: Iran
+🇯🇴 Flag: Jordan
+🇯🇵 Flag: Japan
+🇰🇬 Flag: Kyrgyzstan
+🇰🇭 Flag: Cambodia
+🇰🇵 Flag: North Korea
+🇰🇷 Flag: South Korea
+🇰🇼 Flag: Kuwait
+🇰🇿 Flag: Kazakhstan
+🇱🇦 Flag: Laos
+🇱🇧 Flag: Lebanon
+🇱🇰 Flag: Sri Lanka
+🇲🇲 Flag: Myanmar (Burma)
+🇲🇳 Flag: Mongolia
+🇲🇴 Flag: Macao SAR China
+🇲🇻 Flag: Maldives
+🇲🇾 Flag: Malaysia
+🇳🇵 Flag: Nepal
+🇴🇲 Flag: Oman
+🇵🇭 Flag: Philippines
+🇵🇰 Flag: Pakistan
+🇵🇸 Flag: Palestinian Territories
+🇶🇦 Flag: Qatar
+🇷🇺 Flag: Russia
+🇸🇦 Flag: Saudi Arabia
+🇸🇬 Flag: Singapore
+🇸🇾 Flag: Syria
+🇹🇭 Flag: Thailand
+🇹🇯 Flag: Tajikistan
+🇹🇱 Flag: Timor-Leste
+🇹🇲 Flag: Turkmenistan
+🇹🇷 Flag: Turkey / Türkiye
+🇹🇼 Flag: Taiwan
+🇺🇿 Flag: Uzbekistan
+🇻🇳 Flag: Vietnam
+🇾🇪 Flag: Yemen
+🇦🇩 Flag: Andorra
+🇦🇱 Flag: Albania
+🇦🇲 Flag: Armenia
+🇦🇹 Flag: Austria
+🇧🇦 Flag: Bosnia & Herzegovina
+🇧🇪 Flag: Belgium
+🇧🇬 Flag: Bulgaria
+🇧🇾 Flag: Belarus
+🇨🇭 Flag: Switzerland
+🇨🇶 Flag: Sark
+🇨🇾 Flag: Cyprus
+🇨🇿 Flag: Czechia
+🇩🇪 Flag: Germany
+🇩🇰 Flag: Denmark
+🇪🇦 Flag: Ceuta & Melilla
+🇪🇪 Flag: Estonia
+🇪🇸 Flag: Spain
+🇪🇺 Flag: European Union
+🇫🇮 Flag: Finland
+🇫🇷 Flag: France
+🇬🇧 Flag: United Kingdom
+🇬🇪 Flag: Georgia
+🇬🇬 Flag: Guernsey
+🇬🇮 Flag: Gibraltar
+🇬🇷 Flag: Greece
+🇭🇷 Flag: Croatia
+🇭🇺 Flag: Hungary
+🇮🇪 Flag: Ireland
+🇮🇲 Flag: Isle of Man
+🇮🇸 Flag: Iceland
+🇮🇹 Flag: Italy
+🇯🇪 Flag: Jersey
+🇱🇮 Flag: Liechtenstein
+🇱🇹 Flag: Lithuania
+🇱🇺 Flag: Luxembourg
+🇱🇻 Flag: Latvia
+🇲🇨 Flag: Monaco
+🇲🇩 Flag: Moldova
+🇲🇪 Flag: Montenegro
+🇲🇰 Flag: North Macedonia
+🇲🇹 Flag: Malta
+🇳🇱 Flag: Netherlands
+🇳🇴 Flag: Norway
+🇵🇱 Flag: Poland
+🇵🇹 Flag: Portugal
+🇷🇴 Flag: Romania
+🇷🇸 Flag: Serbia
+🇷🇺 Flag: Russia
+🇸🇪 Flag: Sweden
+🇸🇮 Flag: Slovenia
+🇸🇰 Flag: Slovakia
+🇸🇲 Flag: San Marino
+🇺🇦 Flag: Ukraine
+🇻🇦 Flag: Vatican City / Holy See
+🇽🇰 Flag: Kosovo
 🏴󠁧󠁢󠁥󠁮󠁧󠁿 Flag: England
 🏴󠁧󠁢󠁳󠁣󠁴󠁿 Flag: Scotland
 🏴󠁧󠁢󠁷󠁬󠁳󠁿 Flag: Wales
+🇦🇨 Flag: Ascension Island
+🇦🇶 Flag: Antarctica
+* 🇦🇸 Flag: American Samoa
+🇦🇺 Flag: Australia
+🇦🇽 Flag: Åland Islands
+🇧🇻 Flag: Bouvet Island
+🇨🇨 Flag: Cocos (Keeling) Islands
+🇨🇰 Flag: Cook Islands
+🇨🇵 Flag: Clipperton Island
+🇨🇽 Flag: Christmas Island
+🇩🇬 Flag: Diego Garcia
+🇫🇯 Flag: Fiji
+🇫🇲 Flag: Micronesia
+🇬🇱 Flag: Greenland
+🇬🇸 Flag: South Georgia & South Sandwich Islands
+* 🇬🇺 Flag: Guam
+🇭🇲 Flag: Heard Island & McDonald Islands
+🇮🇨 Flag: Canary Islands
+🇮🇴 Flag: British Indian Ocean Territory
+🇰🇮 Flag: Kiribati
+🇲🇭 Flag: Marshall Islands
+* 🇲🇵 Flag: Northern Mariana Islands
+🇳🇨 Flag: New Caledonia
+🇳🇫 Flag: Norfolk Island
+🇳🇷 Flag: Nauru
+🇳🇺 Flag: Niue
+🇳🇿 Flag: New Zealand
+🇵🇫 Flag: French Polynesia
+🇵🇬 Flag: Papua New Guinea
+🇵🇳 Flag: Pitcairn Islands
+🇵🇼 Flag: Palau
+🇷🇪 Flag: Réunion
+🇸🇧 Flag: Solomon Islands
+🇸🇭 Flag: St. Helena, Ascension & Tristan Da Cunha
+🇸🇯 Flag: Svalbard & Jan Mayen
+🇸🇹 Flag: São Tomé & Príncipe
+🇹🇦 Flag: Tristan Da Cunha
+🇹🇫 Flag: French Southern and Antarctic Lands
+🇹🇰 Flag: Tokelau
+🇹🇴 Flag: Tonga
+🇹🇻 Flag: Tuvalu
+* 🇺🇲 Flag: U.S. Outlying Islands
+🇻🇨 Flag: St. Vincent & Grenadines
+🇻🇺 Flag: Vanuatu
+🇼🇫 Flag: Wallis & Futuna
+🇼🇸 Flag: Samoa
+🇾🇹 Flag: Mayotte
 🏳‍🟧‍⬛‍🟧 Refugee Nation Flag

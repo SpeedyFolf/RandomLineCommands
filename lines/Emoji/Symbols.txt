@@ -1,3 +1,4 @@
+💌 Love Letter
 💘 Heart with Arrow
 💝 Heart with Ribbon
 💖 Sparkling Heart
@@ -11,252 +12,31 @@
 ❤️‍🔥 Heart on Fire
 ❤️‍🩹 Mending Heart
 ❤️ Red Heart
+🩷 Pink Heart
 🧡 Orange Heart
 💛 Yellow Heart
 💚 Green Heart
 💙 Blue Heart
+🩵 Light Blue Heart
 💜 Purple Heart
 🤎 Brown Heart
 🖤 Black Heart
+🩶 Grey Heart
 🤍 White Heart
+💋 Kiss Mark
 💯 Hundred Points
 💢 Anger Symbol
+💥 Collision
+💦 Sweat Droplets
+💨 Dashing Away
+🕳️ Hole
 💬 Speech Balloon
 👁️‍🗨️ Eye in Speech Bubble
 🗨️ Left Speech Bubble
 🗯️ Right Anger Bubble
 💭 Thought Balloon
 💤 Zzz
-💮 White Flower
-♨️ Hot Springs
-💈 Barber Pole
-🛑 Stop Sign
-🕛 Twelve O’Clock
-🕧 Twelve-Thirty
-🕐 One O’Clock
-🕜 One-Thirty
-🕑 Two O’Clock
-🕝 Two-Thirty
-🕒 Three O’Clock
-🕞 Three-Thirty
-🕓 Four O’Clock
-🕟 Four-Thirty
-🕔 Five O’Clock
-🕠 Five-Thirty
-🕕 Six O’Clock
-🕡 Six-Thirty
-🕖 Seven O’Clock
-🕢 Seven-Thirty
-🕗 Eight O’Clock
-🕣 Eight-Thirty
-🕘 Nine O’Clock
-🕤 Nine-Thirty
-🕙 Ten O’Clock
-🕥 Ten-Thirty
-🕚 Eleven O’Clock
-🕦 Eleven-Thirty
-🌀 Cyclone
-♠️ Spade Suit
-♥️ Heart Suit
-♦️ Diamond Suit
-♣️ Club Suit
-🃏 Joker
-🀄 Mahjong Red Dragon
-🎴 Flower Playing Cards
-🔇 Muted Speaker
-🔈 Speaker Low Volume
-🔉 Speaker Medium Volume
-🔊 Speaker High Volume
-📢 Loudspeaker
-📣 Megaphone
-📯 Postal Horn
-🔔 Bell
-🔕 Bell with Slash
-🎵 Musical Note
-🎶 Musical Notes
-💹 Chart Increasing with Yen
-🛗 Elevator
-🏧 ATM Sign
-🚮 Litter in Bin Sign
-🚰 Potable Water
-♿ Wheelchair Symbol
-🚹 Men’s Room
-🚺 Women’s Room
-🚻 Restroom
-🚼 Baby Symbol
-🚾 Water Closet
-⚠️ Warning
-🚸 Children Crossing
-⛔ No Entry
-🚫 Prohibited
-🚳 No Bicycles
-🚭 No Smoking
-🚯 No Littering
-🚱 Non-Potable Water
-🚷 No Pedestrians
-📵 No Mobile Phones
-🔞 No One Under Eighteen
-☢️ Radioactive
-☣️ Biohazard
-⬆️ Up Arrow
-↗️ Up-Right Arrow
-➡️ Right Arrow
-↘️ Down-Right Arrow
-⬇️ Down Arrow
-↙️ Down-Left Arrow
-⬅️ Left Arrow
-↖️ Up-Left Arrow
-↕️ Up-Down Arrow
-↔️ Left-Right Arrow
-↩️ Right Arrow Curving Left
-↪️ Left Arrow Curving Right
-⤴️ Right Arrow Curving Up
-⤵️ Right Arrow Curving Down
-🔃 Clockwise Vertical Arrows
-🔄 Counterclockwise Arrows Button
-🔙 Back Arrow
-🔚 End Arrow
-🔛 On! Arrow
-🔜 Soon Arrow
-🔝 Top Arrow
-🛐 Place of Worship
-⚛️ Atom Symbol
-🕉️ Om
-✡️ Star of David
-☸️ Wheel of Dharma
-☯️ Yin Yang
-✝️ Latin Cross
-☦️ Orthodox Cross
-☪️ Star and Crescent
-☮️ Peace Symbol
-🕎 Menorah
-🔯 Dotted Six-Pointed Star
-♈ Aries
-♉ Taurus
-♊ Gemini
-♋ Cancer
-♌ Leo
-♍ Virgo
-♎ Libra
-♏ Scorpio
-♐ Sagittarius
-♑ Capricorn
-♒ Aquarius
-♓ Pisces
-⛎ Ophiuchus
-🔀 Shuffle Tracks Button
-🔁 Repeat Button
-🔂 Repeat Single Button
-▶️ Play Button
-⏩ Fast-Forward Button
-⏭️ Next Track Button
-⏯️ Play or Pause Button
-◀️ Reverse Button
-⏪ Fast Reverse Button
-⏮️ Last Track Button
-🔼 Upwards Button
-⏫ Fast Up Button
-🔽 Downwards Button
-⏬ Fast Down Button
-⏸️ Pause Button
-⏹️ Stop Button
-⏺️ Record Button
-⏏️ Eject Button
-🎦 Cinema
-🔅 Dim Button
-🔆 Bright Button
-📶 Antenna Bars
-📳 Vibration Mode
-📴 Mobile Phone Off
-♀️ Female Sign
-♂️ Male Sign
-✖️ Multiply
-➕ Plus
-➖ Minus
-➗ Divide
-♾️ Infinity
-‼️ Double Exclamation Mark
-⁉️ Exclamation Question Mark
-❓ Red Question Mark
-❔ White Question Mark
-❕ White Exclamation Mark
-❗ Red Exclamation Mark
-〰️ Wavy Dash
-💱 Currency Exchange
-💲 Heavy Dollar Sign
-⚕️ Medical Symbol
-♻️ Recycling Symbol
-⚜️ Fleur-de-lis
-🔱 Trident Emblem
-📛 Name Badge
-🔰 Japanese Symbol for Beginner
-⭕ Hollow Red Circle
-✅ Check Mark Button
-☑️ Check Box with Check
-✔️ Check Mark
-❌ Cross Mark
-❎ Cross Mark Button
-➰ Curly Loop
-➿ Double Curly Loop
-〽️ Part Alternation Mark
-✳️ Eight-Spoked Asterisk
-✴️ Eight-Pointed Star
-❇️ Sparkle
-©️ Copyright
-®️ Registered
-™️ Trade Mark
-#️⃣ Keycap Number Sign
-*️⃣ Keycap Asterisk
-0️⃣ Keycap Digit Zero
-1️⃣ Keycap Digit One
-2️⃣ Keycap Digit Two
-3️⃣ Keycap Digit Three
-4️⃣ Keycap Digit Four
-5️⃣ Keycap Digit Five
-6️⃣ Keycap Digit Six
-7️⃣ Keycap Digit Seven
-8️⃣ Keycap Digit Eight
-9️⃣ Keycap Digit Nine
-🔟 Keycap: 10
-🔠 Input Latin Uppercase
-🔡 Input Latin Lowercase
-🔢 Input Numbers
-🔣 Input Symbols
-🔤 Input Latin Letters
-🅰️ A Button (Blood Type)
-🆎 AB Button (Blood Type)
-🅱️ B Button (Blood Type)
-🆑 CL Button
-🆒 Cool Button
-🆓 Free Button
-ℹ️ Information
-🆔 ID Button
-Ⓜ️ Circled M
-🆕 New Button
-🆖 NG Button
-🅾️ O Button (Blood Type)
-🆗 OK Button
-🅿️ P Button
-🆘 SOS Button
-🆙 Up! Button
-🆚 Vs Button
-🈁 Japanese “Here” Button
-🈂️ Japanese “Service Charge” Button
-🈷️ Japanese “Monthly Amount” Button
-🈶 Japanese “Not Free of Charge” Button
-🈯 Japanese “Reserved” Button
-🉐 Japanese “Bargain” Button
-🈹 Japanese “Discount” Button
-🈚 Japanese “Free of Charge” Button
-🈲 Japanese “Prohibited” Button
-🉑 Japanese “Acceptable” Button
-🈸 Japanese “Application” Button
-🈴 Japanese “Passing Grade” Button
-🈳 Japanese “Vacancy” Button
-㊗️ Japanese “Congratulations” Button
-㊙️ Japanese “Secret” Button
-🈺 Japanese “Open for Business” Button
-🈵 Japanese “No Vacancy” Button
+🫟 Splatter
 🔴 Red Circle
 🟠 Orange Circle
 🟡 Yellow Circle
@@ -291,3 +71,190 @@
 🔘 Radio Button
 🔳 White Square Button
 🔲 Black Square Button
+🛗 Elevator
+🏧 ATM Sign
+🚮 Litter in Bin Sign
+🚰 Potable Water
+♿ Wheelchair Symbol
+🚹 Men’s Room
+🚺 Women’s Room
+🚻 Restroom
+🚼 Baby Symbol
+🚾 Water Closet
+🛂 Passport Control
+🛃 Customs
+🛄 Baggage Claim
+🛅 Left Luggage
+⚠️ Warning
+🚸 Children Crossing
+⛔ No Entry
+🚫 Prohibited
+🚳 No Bicycles
+🚭 No Smoking
+🚯 No Littering
+🚱 Non-Potable Water
+🚷 No Pedestrians
+📵 No Mobile Phones
+🔞 No One Under Eighteen
+☢️ Radioactive
+☣️ Biohazard
+⬆️ Up Arrow
+↗️ Up-Right Arrow
+➡️ Right Arrow
+↘️ Down-Right Arrow
+⬇️ Down Arrow
+↙️ Down-Left Arrow
+⬅️ Left Arrow
+↖️ Up-Left Arrow
+↕️ Up-Down Arrow
+↔️ Left-Right Arrow
+↩️ Right Arrow Curving Left
+↪️ Left Arrow Curving Right
+⤴️ Right Arrow Curving Up
+⤵️ Right Arrow Curving Down
+🔃 Clockwise Vertical Arrows
+🔄 Counterclockwise Arrows Button
+🔙 Back Arrow
+🔚 End Arrow
+🔛 On! Arrow
+🔜 Soon Arrow
+🔝 Top Arrow
+🔀 Shuffle Tracks Button
+🔁 Repeat Button
+🔂 Repeat Single Button
+▶️ Play Button
+⏩ Fast-Forward Button
+⏭️ Next Track Button
+⏯️ Play or Pause Button
+◀️ Reverse Button
+⏪ Fast Reverse Button
+⏮️ Last Track Button
+🔼 Upwards Button
+⏫ Fast Up Button
+🔽 Downwards Button
+⏬ Fast Down Button
+⏸️ Pause Button
+⏹️ Stop Button
+⏺️ Record Button
+⏏️ Eject Button
+🎦 Cinema
+🔅 Dim Button
+🔆 Bright Button
+📶 Antenna Bars
+🛜 Wireless
+📳 Vibration Mode
+📴 Mobile Phone Off
+🛐 Place of Worship
+🕉️ Om
+✡️ Star of David
+☸️ Wheel of Dharma
+☯️ Yin Yang
+✝️ Latin Cross
+☦️ Orthodox Cross
+☪️ Star and Crescent
+☮️ Peace Symbol
+🕎 Menorah
+🔯 Dotted Six-Pointed Star
+🪯 Khanda
+♈ Aries
+♉ Taurus
+♊ Gemini
+♋ Cancer
+♌ Leo
+♍ Virgo
+♎ Libra
+♏ Scorpio
+♐ Sagittarius
+♑ Capricorn
+♒ Aquarius
+♓ Pisces
+⛎ Ophiuchus
+♀️ Female Sign
+♂️ Male Sign
+⚧️ Transgender Symbol
+✖️ Multiply
+➕ Plus
+➖ Minus
+➗ Divide
+🟰 Heavy Equals Sign
+♾️ Infinity
+‼️ Double Exclamation Mark
+⁉️ Exclamation Question Mark
+❓ Red Question Mark
+❔ White Question Mark
+❕ White Exclamation Mark
+❗ Red Exclamation Mark
+〰️ Wavy Dash
+💱 Currency Exchange
+💲 Heavy Dollar Sign
+#️⃣ Keycap Number Sign
+*️⃣ Keycap Asterisk
+0️⃣Keycap Digit Zero
+1️⃣Keycap Digit One
+2️⃣Keycap Digit Two
+3️⃣Keycap Digit Three
+4️⃣Keycap Digit Four
+5️⃣Keycap Digit Five
+6️⃣Keycap Digit Six
+7️⃣Keycap Digit Seven
+8️⃣Keycap Digit Eight
+9️⃣Keycap Digit Nine
+🔟 Keycap: 10
+🔠 Input Latin Uppercase
+🔡 Input Latin Lowercase
+🔢 Input Numbers
+🔣 Input Symbols
+🔤 Input Latin Letters
+🅰️ A Button (Blood Type)
+🆎 AB Button (Blood Type)
+🅱️ B Button (Blood Type)
+🆑 CL Button
+🆒 Cool Button
+🆓 Free Button
+ℹ️Information
+🆔 ID Button
+Ⓜ️ Circled M
+🆕 New Button
+🆖 NG Button
+🅾️ O Button (Blood Type)
+🆗 OK Button
+🆘 SOS Button
+🆙 Up! Button
+🆚 Vs Button
+🈁 Japanese “Here” Button
+🈂️ Japanese “Service Charge” Button
+🈷️ Japanese “Monthly Amount” Button
+🈶 Japanese “Not Free of Charge” Button
+🈯 Japanese “Reserved” Button
+🉐 Japanese “Bargain” Button
+🈹 Japanese “Discount” Button
+🈚 Japanese “Free of Charge” Button
+🈲 Japanese “Prohibited” Button
+🉑 Japanese “Acceptable” Button
+🈸 Japanese “Application” Button
+🈴 Japanese “Passing Grade” Button
+🈳 Japanese “Vacancy” Button
+㊗️ Japanese “Congratulations” Button
+㊙️ Japanese “Secret” Button
+🈺 Japanese “Open for Business” Button
+🈵 Japanese “No Vacancy” Button
+⚕️ Medical Symbol
+♻️ Recycling Symbol
+⚜️ Fleur-de-lis
+📛 Name Badge
+🔰 Japanese Symbol for Beginner
+⭕ Hollow Red Circle
+✅ Check Mark Button
+☑️ Check Box with Check
+✔️ Check Mark
+❌ Cross Mark
+❎ Cross Mark Button
+➰ Curly Loop
+➿ Double Curly Loop
+〽️ Part Alternation Mark
+✳️ Eight-Spoked Asterisk
+✴️ Eight-Pointed Star
+❇️ Sparkle
+©️ Copyright
+®️ Registered
+™️ Trade Mark

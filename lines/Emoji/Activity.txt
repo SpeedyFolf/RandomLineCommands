@@ -1,60 +1,24 @@
-🕴️ Person in Suit Levitating
-🧗 Person Climbing
-🧗‍♂️ Man Climbing
-🧗‍♀️ Woman Climbing
-🤺 Person Fencing
-🏇 Horse Racing
-⛷️ Skier
-🏂 Snowboarder
-🏌️ Person Golfing
-🏌️‍♂️ Man Golfing
-🏌️‍♀️ Woman Golfing
-🏄 Person Surfing
-🏄‍♂️ Man Surfing
-🏄‍♀️ Woman Surfing
-🚣 Person Rowing Boat
-🚣‍♂️ Man Rowing Boat
-🚣‍♀️ Woman Rowing Boat
-🏊 Person Swimming
-🏊‍♂️ Man Swimming
-🏊‍♀️ Woman Swimming
-⛹️ Person Bouncing Ball
-⛹️‍♂️ Man Bouncing Ball
-⛹️‍♀️ Woman Bouncing Ball
-🏋️ Person Lifting Weights
-🏋️‍♂️ Man Lifting Weights
-🏋️‍♀️ Woman Lifting Weights
-🚴 Person Biking
-🚴‍♂️ Man Biking
-🚴‍♀️ Woman Biking
-🚵 Person Mountain Biking
-🚵‍♂️ Man Mountain Biking
-🚵‍♀️ Woman Mountain Biking
-🤸 Person Cartwheeling
-🤸‍♂️ Man Cartwheeling
-🤸‍♀️ Woman Cartwheeling
-🤼 People Wrestling
-🤼‍♂️ Men Wrestling
-🤼‍♀️ Women Wrestling
-🤽 Person Playing Water Polo
-🤽‍♂️ Man Playing Water Polo
-🤽‍♀️ Woman Playing Water Polo
-🤾 Person Playing Handball
-🤾‍♂️ Man Playing Handball
-🤾‍♀️ Woman Playing Handball
-🤹 Person Juggling
-🤹‍♂️ Man Juggling
-🤹‍♀️ Woman Juggling
-🧘 Person in Lotus Position
-🧘‍♂️ Man in Lotus Position
-🧘‍♀️ Woman in Lotus Position
-🎪 Circus Tent
-🛹 Skateboard
-🛼 Roller Skate
-🛶 Canoe
-🎗️ Reminder Ribbon
+🎃 Jack-O-Lantern
+🎄 Christmas Tree
+🎆 Fireworks
+🎇 Sparkler
+🧨 Firecracker
+✨ Sparkles
+🎈 Balloon
+🎉 Party Popper
+🎊 Confetti Ball
+🎋 Tanabata Tree
+🎍 Pine Decoration
+🎎 Japanese Dolls
+🎏 Carp Streamer
+🎐 Wind Chime
+🎑 Moon Viewing Ceremony
+🧧 Red Envelope
+🎁 Wrapped Gift
 🎟️ Admission Tickets
 🎫 Ticket
+🏮 Red Paper Lantern
+🪔 Diya Lamp
 🎖️ Military Medal
 🏆 Trophy
 🏅 Sports Medal
@@ -83,31 +47,34 @@
 ⛳ Flag in Hole
 ⛸️ Ice Skate
 🎣 Fishing Pole
+🤿 Diving Mask
 🎽 Running Shirt
 🎿 Skis
 🛷 Sled
 🥌 Curling Stone
 🎯 Bullseye
+🪀 Yo-Yo
+🪁 Kite
+🔫 Water Pistol
 🎱 Pool 8 Ball
+🔮 Crystal Ball
+🪄 Magic Wand
 🎮 Video Game
+🕹️ Joystick
 🎰 Slot Machine
 🎲 Game Die
 🧩 Puzzle Piece
+🪅 Piñata
+🪩 Mirror Ball
+🪆 Nesting Dolls
+♠️ Spade Suit
+♥️ Heart Suit
+♦️ Diamond Suit
+♣️ Club Suit
 ♟️ Chess Pawn
+🃏 Joker
+🀄 Mahjong Red Dragon
+🎴 Flower Playing Cards
 🎭 Performing Arts
+🖼️ Framed Picture
 🎨 Artist Palette
-🧵 Thread
-🧶 Yarn
-🎼 Musical Score
-🎤 Microphone
-🎧 Headphone
-🎷 Saxophone
-🪗 Accordion
-🎸 Guitar
-🎹 Musical Keyboard
-🎺 Trumpet
-🎻 Violin
-🥁 Drum
-🪘 Long Drum
-🎬 Clapper Board
-🏹 Bow and Arrow

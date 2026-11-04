@@ -1,7 +1,13 @@
-🚣 Person Rowing Boat
+🌍 Globe Showing Europe-Africa
+🌎 Globe Showing Americas
+🌏 Globe Showing Asia-Australia
+🌐 Globe with Meridians
+🗺️ World Map
 🗾 Map of Japan
+🧭 Compass
 🏔️ Snow-Capped Mountain
 ⛰️ Mountain
+🛘 Landslide
 🌋 Volcano
 🗻 Mount Fuji
 🏕️ Camping
@@ -12,6 +18,7 @@
 🏟️ Stadium
 🏛️ Classical Building
 🏗️ Building Construction
+🧱 Brick
 🛖 Hut
 🏘️ Houses
 🏚️ Derelict House
@@ -49,9 +56,15 @@
 🌆 Cityscape at Dusk
 🌇 Sunset
 🌉 Bridge at Night
+♨️ Hot Springs
 🎠 Carousel Horse
+🛝 Playground Slide
 🎡 Ferris Wheel
 🎢 Roller Coaster
+💈 Barber Pole
+🎪 Circus Tent
+🛎️ Bellhop Bell
+🗿 Moai
 🚂 Locomotive
 🚃 Railway Car
 🚄 High-Speed Train
@@ -84,19 +97,28 @@
 🏎️ Racing Car
 🏍️ Motorcycle
 🛵 Motor Scooter
+🦽 Manual Wheelchair
+🦼 Motorized Wheelchair
 🛺 Auto Rickshaw
 🚲 Bicycle
 🛴 Kick Scooter
+🛹 Skateboard
+🛼 Roller Skate
 🚏 Bus Stop
 🛣️ Motorway
 🛤️ Railway Track
+🛢️ Oil Drum
 ⛽ Fuel Pump
+🛞 Wheel
 🚨 Police Car Light
 🚥 Horizontal Traffic Light
 🚦 Vertical Traffic Light
+🛑 Stop Sign
 🚧 Construction
 ⚓ Anchor
+🛟 Ring Buoy
 ⛵ Sailboat
+🛶 Canoe
 🚤 Speedboat
 🛳️ Passenger Ship
 ⛴️ Ferry
@@ -115,19 +137,3 @@
 🛰️ Satellite
 🚀 Rocket
 🛸 Flying Saucer
-🪐 Ringed Planet
-🌠 Shooting Star
-🌌 Milky Way
-⛱️ Umbrella on Ground
-🎆 Fireworks
-🎇 Sparkler
-🎑 Moon Viewing Ceremony
-💴 Yen Banknote
-💵 Dollar Banknote
-💶 Euro Banknote
-💷 Pound Banknote
-🗿 Moai
-🛂 Passport Control
-🛃 Customs
-🛄 Baggage Claim
-🛅 Left Luggage

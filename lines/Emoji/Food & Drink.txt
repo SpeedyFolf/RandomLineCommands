@@ -3,6 +3,7 @@
 🍉 Watermelon
 🍊 Tangerine
 🍋 Lemon
+🍋‍🟩 Lime
 🍌 Banana
 🍍 Pineapple
 🥭 Mango
@@ -29,9 +30,13 @@
 🥦 Broccoli
 🧄 Garlic
 🧅 Onion
-🍄 Mushroom
 🥜 Peanuts
+🫘 Beans
 🌰 Chestnut
+🫚 Ginger Root
+🫛 Pea Pod
+🍄‍🟫 Brown Mushroom
+🫜 Root Vegetable
 🍞 Bread
 🥐 Croissant
 🥖 Baguette Bread
@@ -66,13 +71,13 @@
 🧈 Butter
 🧂 Salt
 🥫 Canned Food
+🍝 Spaghetti
 🍱 Bento Box
 🍘 Rice Cracker
 🍙 Rice Ball
 🍚 Cooked Rice
 🍛 Curry Rice
 🍜 Steaming Bowl
-🍝 Spaghetti
 🍠 Roasted Sweet Potato
 🍢 Oden
 🍣 Sushi
@@ -83,7 +88,6 @@
 🥟 Dumpling
 🥠 Fortune Cookie
 🥡 Takeout Box
-🦪 Oyster
 🍦 Soft Ice Cream
 🍧 Shaved Ice
 🍨 Ice Cream
@@ -112,12 +116,15 @@
 🍻 Clinking Beer Mugs
 🥂 Clinking Glasses
 🥃 Tumbler Glass
+🫗 Pouring Liquid
 🥤 Cup with Straw
 🧋 Bubble Tea
 🧃 Beverage Box
 🧉 Mate
-🧊 Ice
 🥢 Chopsticks
 🍽️ Fork and Knife with Plate
 🍴 Fork and Knife
 🥄 Spoon
+🔪 Kitchen Knife
+🫙 Jar
+🏺 Amphora

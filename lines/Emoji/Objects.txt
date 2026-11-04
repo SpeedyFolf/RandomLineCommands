@@ -1,62 +1,85 @@
-💌 Love Letter
-🕳️ Hole
-💣 Bomb
-🛀 Person Taking Bath
-🛌 Person in Bed
-🔪 Kitchen Knife
-🏺 Amphora
-🗺️ World Map
-🧭 Compass
-🧱 Brick
-💈 Barber Pole
-🦽 Manual Wheelchair
-🦼 Motorized Wheelchair
-🛢️ Oil Drum
-🛎️ Bellhop Bell
-🧳 Luggage
-⌛ Hourglass Done
-⏳ Hourglass Not Done
-⌚ Watch
-⏰ Alarm Clock
-⏱️ Stopwatch
-⏲️ Timer Clock
-🕰️ Mantelpiece Clock
-🌡️ Thermometer
-⛱️ Umbrella on Ground
-🧨 Firecracker
-🎈 Balloon
-🎉 Party Popper
-🎊 Confetti Ball
-🎎 Japanese Dolls
-🎏 Carp Streamer
-🎐 Wind Chime
-🧧 Red Envelope
 🎀 Ribbon
-🎁 Wrapped Gift
-🤿 Diving Mask
-🪀 Yo-Yo
-🪁 Kite
-🔮 Crystal Ball
-🪄 Magic Wand
-🧿 Nazar Amulet
-🕹️ Joystick
-🧸 Teddy Bear
-🪅 Piñata
-🪆 Nesting Dolls
-🖼️ Framed Picture
-🧵 Thread
-🪡 Sewing Needle
-🧶 Yarn
-🪢 Knot
+🎗️ Reminder Ribbon
+👓 Glasses
+🕶️ Sunglasses
+🥽 Goggles
+🥼 Lab Coat
+🦺 Safety Vest
+👔 Necktie
+👕 T-Shirt
+👖 Jeans
+🧣 Scarf
+🧤 Gloves
+🧥 Coat
+🧦 Socks
+👗 Dress
+👘 Kimono
+🥻 Sari
+🩱 One-Piece Swimsuit
+🩲 Briefs
+🩳 Shorts
+👙 Bikini
+👚 Woman’s Clothes
+🪭 Folding Hand Fan
+👛 Purse
+👜 Handbag
+👝 Clutch Bag
 🛍️ Shopping Bags
+🎒 Backpack
+🩴 Thong Sandal
+👞 Man’s Shoe
+👟 Running Shoe
+🥾 Hiking Boot
+🥿 Flat Shoe
+👠 High-Heeled Shoe
+👡 Woman’s Sandal
+🩰 Ballet Shoes
+👢 Woman’s Boot
+🪮 Hair Pick
+👑 Crown
+👒 Woman’s Hat
+🎩 Top Hat
+🎓 Graduation Cap
+🧢 Billed Cap
+🪖 Military Helmet
+⛑️ Rescue Worker’s Helmet
 📿 Prayer Beads
+💄 Lipstick
+💍 Ring
 💎 Gem Stone
+🦯 White Cane
+🧿 Nazar Amulet
+🔇 Muted Speaker
+🔈 Speaker Low Volume
+🔉 Speaker Medium Volume
+🔊 Speaker High Volume
+📢 Loudspeaker
+📣 Megaphone
 📯 Postal Horn
+🔔 Bell
+🔕 Bell with Slash
+🎼 Musical Score
+🎵 Musical Note
+🎶 Musical Notes
 🎙️ Studio Microphone
 🎚️ Level Slider
 🎛️ Control Knobs
+🎤 Microphone
+🎧 Headphone
 📻 Radio
+🎷 Saxophone
+🎺 Trumpet
+🪊 Trombone
+🪗 Accordion
+🎸 Guitar
+🎹 Musical Keyboard
+🎻 Violin
 🪕 Banjo
+🥁 Drum
+🪘 Long Drum
+🪇 Maracas
+🪈 Flute
+🪉 Harp
 📱 Mobile Phone
 📲 Mobile Phone with Arrow
 ☎️ Telephone
@@ -64,6 +87,7 @@
 📟 Pager
 📠 Fax Machine
 🔋 Battery
+🪫 Low Battery
 🔌 Electric Plug
 💻 Laptop
 🖥️ Desktop Computer
@@ -75,22 +99,15 @@
 💾 Floppy Disk
 💿 Optical Disk
 📀 DVD
-🧮 Abacus
 🎥 Movie Camera
 🎞️ Film Frames
 📽️ Film Projector
+🎬 Clapper Board
 📺 Television
 📷 Camera
 📸 Camera with Flash
 📹 Video Camera
 📼 Videocassette
-🔍 Magnifying Glass Tilted Left
-🔎 Magnifying Glass Tilted Right
-🕯️ Candle
-💡 Light Bulb
-🔦 Flashlight
-🏮 Red Paper Lantern
-🪔 Diya Lamp
 📔 Notebook with Decorative Cover
 📕 Closed Book
 📖 Open Book
@@ -108,15 +125,6 @@
 📑 Bookmark Tabs
 🔖 Bookmark
 🏷️ Label
-💰 Money Bag
-🪙 Coin
-💴 Yen Banknote
-💵 Dollar Banknote
-💶 Euro Banknote
-💷 Pound Banknote
-💸 Money with Wings
-💳 Credit Card
-🧾 Receipt
 ✉️ Envelope
 📧 E-Mail
 📨 Incoming Envelope
@@ -137,6 +145,7 @@
 🖌️ Paintbrush
 🖍️ Crayon
 📝 Memo
+💼 Briefcase
 📁 File Folder
 📂 Open File Folder
 🗂️ Card Index Dividers
@@ -159,6 +168,60 @@
 🗃️ Card File Box
 🗄️ File Cabinet
 🗑️ Wastebasket
+🪪 Identification Card
+⌛ Hourglass Done
+⏳ Hourglass Not Done
+⌚ Watch
+⏰ Alarm Clock
+⏱️ Stopwatch
+⏲️ Timer Clock
+🕰️ Mantelpiece Clock
+🕛 Twelve O’Clock
+🕧 Twelve-Thirty
+🕐 One O’Clock
+🕜 One-Thirty
+🕑 Two O’Clock
+🕝 Two-Thirty
+🕒 Three O’Clock
+🕞 Three-Thirty
+🕓 Four O’Clock
+🕟 Four-Thirty
+🕔 Five O’Clock
+🕠 Five-Thirty
+🕕 Six O’Clock
+🕡 Six-Thirty
+🕖 Seven O’Clock
+🕢 Seven-Thirty
+🕗 Eight O’Clock
+🕣 Eight-Thirty
+🕘 Nine O’Clock
+🕤 Nine-Thirty
+🕙 Ten O’Clock
+🕥 Ten-Thirty
+🕚 Eleven O’Clock
+🕦 Eleven-Thirty
+🧮 Abacus
+🪙 Coin
+💰 Money Bag
+🪎 Treasure Chest
+💴 Yen Banknote
+💵 Dollar Banknote
+💶 Euro Banknote
+💷 Pound Banknote
+💸 Money with Wings
+💳 Credit Card
+🧾 Receipt
+💹 Chart Increasing with Yen
+🧳 Luggage
+🌡️ Thermometer
+🧸 Teddy Bear
+🧶 Yarn
+🪢 Knot
+🔍 Magnifying Glass Tilted Left
+🔎 Magnifying Glass Tilted Right
+🕯️ Candle
+💡 Light Bulb
+🔦 Flashlight
 🔒 Locked
 🔓 Unlocked
 🔏 Locked with Pen
@@ -172,8 +235,9 @@
 🛠️ Hammer and Wrench
 🗡️ Dagger
 ⚔️ Crossed Swords
-🔫 Water Pistol
+💣 Bomb
 🪃 Boomerang
+🏹 Bow and Arrow
 🛡️ Shield
 🪚 Carpentry Saw
 🔧 Wrench
@@ -182,25 +246,25 @@
 ⚙️ Gear
 🗜️ Clamp
 ⚖️ Balance Scale
-🦯 White Cane
 🔗 Link
+⛓️‍💥 Broken Chain
 ⛓️ Chains
 🪝 Hook
 🧰 Toolbox
 🧲 Magnet
 🪜 Ladder
+🪏 Shovel
 ⚗️ Alembic
 🧪 Test Tube
 🧫 Petri Dish
-🧬 DNA
 🔬 Microscope
 🔭 Telescope
 📡 Satellite Antenna
 💉 Syringe
-🩸 Drop of Blood
-💊 Pill
 🩹 Adhesive Bandage
+🩼 Crutch
 🩺 Stethoscope
+🩻 X-Ray
 🚪 Door
 🪞 Mirror
 🪟 Window
@@ -220,6 +284,7 @@
 🧻 Roll of Paper
 🪣 Bucket
 🧼 Soap
+🫧 Bubbles
 🪥 Toothbrush
 🧽 Sponge
 🧯 Fire Extinguisher
@@ -228,6 +293,4 @@
 ⚰️ Coffin
 🪦 Headstone
 ⚱️ Funeral Urn
-🗿 Moai
 🪧 Placard
-🚰 Potable Water

@@ -33,7 +33,8 @@ The emoji category names are taken from [Emojipedia](https://emojipedia.org)
 !Flags / !Flag / !FlagsEmoji / !FlagEmoji - An emoji from the Flags category\
 !FoodDrink / !FoodDrinkEmoji - An emoji from the Food and Drink category\
 !Objects / !Object / !ObjectsEmoji / !ObjectEmoji - An emoji from the Objects category\
-!SmileysPeople / !SmileysPeopleEmoji - An emoji from the Smileys and People category\
+!Smileys / !SmileysEmoji - An emoji from the Smileys category\
+!People / !PeopleEmoji - An emoji from the People category\
 !Symbols / !Symbol / !SymbolsEmoji / !SymbolEmoji - An emoji from the Symbols category\
 !TravelPlaces / !TravelPlacesEmoji - An emoji from the Travel and Places category
 

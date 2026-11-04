@@ -63,7 +63,8 @@ var animalsnatureemojifile = "./lines/Emoji/Animals & Nature.txt";
 var flagsemojifile = "./lines/Emoji/Flags.txt";
 var fooddrinkemojifile = "./lines/Emoji/Food & Drink.txt";
 var objectsemojifile = "./lines/Emoji/Objects.txt";
-var smileyspeopleemojifile = "./lines/Emoji/Smileys & People.txt";
+var smileysemojifile = "./lines/Emoji/Smileys.txt";
+var peopleemojifile = "./lines/Emoji/People.txt";
 var symbolsemojifile = "./lines/Emoji/Symbols.txt";
 var travelplacesemojifile = "./lines/Emoji/Travel & Places.txt";
 /* General Facts lines */
@@ -285,9 +286,13 @@ function readMessages(channel, user, message, self) {
 		case "!objectemoji":
 			readTheFile(channel, objectsemojifile);
 			break;
-		case "!smileyspeople":
-		case "!smileyspeopleemoji":
-			readTheFile(channel, smileyspeopleemojifile);
+		case "!smileys":
+		case "!smileysemoji":
+			readTheFile(channel, smileysemojifile);
+			break;
+		case "!people":
+		case "!peopleemoji":
+			readTheFile(channel, peopleemojifile);
 			break;
 		case "!symbols":
 		case "!symbol":

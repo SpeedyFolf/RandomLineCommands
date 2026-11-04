@@ -1,10 +1,3 @@
-🙈 See-No-Evil Monkey
-🙉 Hear-No-Evil Monkey
-🙊 Speak-No-Evil Monkey
-💥 Collision
-💫 Dizzy
-💦 Sweat Droplets
-💨 Dashing Away
 🐵 Monkey Face
 🐒 Monkey
 🦍 Gorilla
@@ -25,6 +18,8 @@
 🐅 Tiger
 🐆 Leopard
 🐴 Horse Face
+🫎 Moose
+🫏 Donkey
 🐎 Horse
 🦄 Unicorn
 🦓 Zebra
@@ -87,6 +82,12 @@
 🦩 Flamingo
 🦚 Peacock
 🦜 Parrot
+🪽 Wing
+🐦‍⬛ Black Bird
+🪿 Goose
+🐦‍🔥 Phoenix
+🪹 Empty Nest
+🪺 Nest with Eggs
 🐸 Frog
 🐊 Crocodile
 🐢 Turtle
@@ -99,6 +100,7 @@
 🐳 Spouting Whale
 🐋 Whale
 🐬 Dolphin
+🫍 Orca
 🦭 Seal
 🐟 Fish
 🐠 Tropical Fish
@@ -106,6 +108,13 @@
 🦈 Shark
 🐙 Octopus
 🐚 Spiral Shell
+🪸 Coral
+🪼 Jellyfish
+🦀 Crab
+🦞 Lobster
+🦐 Shrimp
+🦑 Squid
+🦪 Oyster
 🐌 Snail
 🦋 Butterfly
 🐛 Bug
@@ -125,6 +134,7 @@
 💐 Bouquet
 🌸 Cherry Blossom
 💮 White Flower
+🪷 Lotus
 🏵️ Rosette
 🌹 Rose
 🥀 Wilted Flower
@@ -132,6 +142,7 @@
 🌻 Sunflower
 🌼 Blossom
 🌷 Tulip
+🪻 Hyacinth
 🌱 Seedling
 🪴 Potted Plant
 🌲 Evergreen Tree
@@ -146,16 +157,9 @@
 🍂 Fallen Leaf
 🍃 Leaf Fluttering in Wind
 🍄 Mushroom
-🌰 Chestnut
-🦀 Crab
-🦞 Lobster
-🦐 Shrimp
-🦑 Squid
-🌍 Globe Showing Europe-Africa
-🌎 Globe Showing Americas
-🌏 Globe Showing Asia-Australia
-🌐 Globe with Meridians
+🪾 Leafless Tree
 🪨 Rock
+🪵 Wood
 🌑 New Moon
 🌒 Waxing Crescent Moon
 🌓 First Quarter Moon
@@ -171,9 +175,11 @@
 ☀️ Sun
 🌝 Full Moon Face
 🌞 Sun with Face
+🪐 Ringed Planet
 ⭐ Star
 🌟 Glowing Star
 🌠 Shooting Star
+🌌 Milky Way
 ☁️ Cloud
 ⛅ Sun Behind Cloud
 ⛈️ Cloud with Lightning and Rain
@@ -186,9 +192,12 @@
 🌪️ Tornado
 🌫️ Fog
 🌬️ Wind Face
+🌀 Cyclone
 🌈 Rainbow
+🌂 Closed Umbrella
 ☂️ Umbrella
 ☔ Umbrella with Rain Drops
+⛱️ Umbrella on Ground
 ⚡ High Voltage
 ❄️ Snowflake
 ☃️ Snowman
@@ -197,7 +206,3 @@
 🔥 Fire
 💧 Droplet
 🌊 Water Wave
-🎄 Christmas Tree
-✨ Sparkles
-🎋 Tanabata Tree
-🎍 Pine Decoration
