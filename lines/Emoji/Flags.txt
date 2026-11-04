@@ -150,7 +150,6 @@
 🇵🇰 Flag: Pakistan
 🇵🇸 Flag: Palestinian Territories
 🇶🇦 Flag: Qatar
-🇷🇺 Flag: Russia
 🇸🇦 Flag: Saudi Arabia
 🇸🇬 Flag: Singapore
 🇸🇾 Flag: Syria

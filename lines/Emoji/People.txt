@@ -129,9 +129,6 @@
 🙋 Person Raising Hand
 🙋‍♂️ Man Raising Hand
 🙋‍♀️ Woman Raising Hand
-🧏 Deaf Person
-🧏‍♂️ Deaf Man
-🧏‍♀️ Deaf Woman
 🙇 Person Bowing
 🙇‍♂️ Man Bowing
 🙇‍♀️ Woman Bowing
@@ -353,9 +350,6 @@
 🧟‍♀️ Woman Zombie
 🧌 Troll
 🫈 Hairy Creature
-👯 People with Bunny Ears
-👯‍♂️ Men with Bunny Ears
-👯‍♀️ Women with Bunny Ears
 🧑‍🤝‍🧑 People Holding Hands
 👭 Women Holding Hands
 👫 Woman and Man Holding Hands
