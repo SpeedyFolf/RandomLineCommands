@@ -26,7 +26,7 @@
 🇪🇹 Flag: Ethiopia
 🇬🇦 Flag: Gabon
 🇬🇭 Flag: Ghana
-🇬🇲 Flag: Gambia
+🇬🇲 Flag: The Gambia
 🇬🇳 Flag: Guinea
 🇬🇶 Flag: Equatorial Guinea
 🇬🇼 Flag: Guinea-Bissau
@@ -71,7 +71,7 @@
 🇧🇴 Flag: Bolivia
 🇧🇶 Flag: Caribbean Netherlands
 🇧🇷 Flag: Brazil
-🇧🇸 Flag: Bahamas
+🇧🇸 Flag: The Bahamas
 🇧🇿 Flag: Belize
 🇨🇦 Flag: Canada
 🇨🇱 Flag: Chile
@@ -204,7 +204,7 @@
 🇲🇪 Flag: Montenegro
 🇲🇰 Flag: North Macedonia
 🇲🇹 Flag: Malta
-🇳🇱 Flag: Netherlands
+🇳🇱 Flag: The Netherlands
 🇳🇴 Flag: Norway
 🇵🇱 Flag: Poland
 🇵🇹 Flag: Portugal
