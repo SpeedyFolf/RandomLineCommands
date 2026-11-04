@@ -1,49 +1,55 @@
-import os
 import glob
+import os
 import re
 
+
 def process_file(filepath):
-    # Read the file
-    with open(filepath, "r", encoding="utf-8") as f:
-        lines = f.readlines()
+  with open(filepath, 'r', encoding='utf-8') as f:
+    lines = f.readlines()
 
-    processed_lines = []
-    modified = False
+  processed_lines = []
+  for line in lines:
+    line_stripped = line.rstrip('\r\n')
 
-    for line in lines:
-        line_stripped = line.rstrip("\r\n")
+    if not line_stripped:
+      processed_lines.append('\n')
+      continue
 
-        # Match leading non-word/non-space emoji/symbol block and target text/number
-        match = re.match(r"^([^\w\s]+)(\w.*)$", line_stripped)
+    # Find the first uppercase letter in the line (which marks the start of the label name)
+    match = re.search(r'[A-Z]', line_stripped)
+    if match:
+      idx = match.start()
+      # If there isn't already a space right before the uppercase letter, insert one!
+      if idx > 0 and not line_stripped[idx - 1].isspace():
+        line_stripped = line_stripped[:idx] + ' ' + line_stripped[idx:]
 
-        if match:
-            emoji_part, text_part = match.groups()
-            processed_lines.append(f"{emoji_part} {text_part}\n")
-            modified = True
-        else:
-            processed_lines.append(line_stripped + "\n")
+    processed_lines.append(line_stripped + '\n')
 
-    # Overwrite the original file directly
-    with open(filepath, "w", encoding="utf-8") as f:
-        f.writelines(processed_lines)
+  # Overwrite the original file directly
+  with open(filepath, 'w', encoding='utf-8') as f:
+    f.writelines(processed_lines)
 
-    print(f"Updated: {os.path.basename(filepath)}")
+  print(f'Updated: {os.path.basename(filepath)}')
+
 
 def main():
-    # Find all .txt files in the current folder
-    txt_files = glob.glob("*.txt")
+  # Find all .txt files in the current folder
+  txt_files = glob.glob('*.txt')
 
-    count = 0
-    for filepath in txt_files:
-        filename = os.path.basename(filepath)
-        # Skip files that start with '!'
-        if filename.startswith("!"):
-            continue
+  count = 0
+  for filepath in txt_files:
+    filename = os.path.basename(filepath)
 
-        process_file(filepath)
-        count += 1
+    # Ignore any file whose name begins with '!'
+    if filename.startswith('!'):
+      print(f'Skipped: {filename}')
+      continue
 
-    print(f"Finished processing {count} file(s).")
+    process_file(filepath)
+    count += 1
 
-if __name__ == "__main__":
-    main()
+  print(f'\nDone! Processed {count} file(s) successfully.')
+
+
+if __name__ == '__main__':
+  main()

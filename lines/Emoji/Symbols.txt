@@ -189,16 +189,16 @@
 💲 Heavy Dollar Sign
 #️⃣ Keycap Number Sign
 *️⃣ Keycap Asterisk
-0️⃣Keycap Digit Zero
-1️⃣Keycap Digit One
-2️⃣Keycap Digit Two
-3️⃣Keycap Digit Three
-4️⃣Keycap Digit Four
-5️⃣Keycap Digit Five
-6️⃣Keycap Digit Six
-7️⃣Keycap Digit Seven
-8️⃣Keycap Digit Eight
-9️⃣Keycap Digit Nine
+0️⃣ Keycap Digit Zero
+1️⃣ Keycap Digit One
+2️⃣ Keycap Digit Two
+3️⃣ Keycap Digit Three
+4️⃣ Keycap Digit Four
+5️⃣ Keycap Digit Five
+6️⃣ Keycap Digit Six
+7️⃣ Keycap Digit Seven
+8️⃣ Keycap Digit Eight
+9️⃣ Keycap Digit Nine
 🔟 Keycap: 10
 🔠 Input Latin Uppercase
 🔡 Input Latin Lowercase
@@ -211,13 +211,14 @@
 🆑 CL Button
 🆒 Cool Button
 🆓 Free Button
-ℹ️Information
+ℹ️ Information
 🆔 ID Button
 Ⓜ️ Circled M
 🆕 New Button
 🆖 NG Button
 🅾️ O Button (Blood Type)
 🆗 OK Button
+🅿️ P Button
 🆘 SOS Button
 🆙 Up! Button
 🆚 Vs Button
