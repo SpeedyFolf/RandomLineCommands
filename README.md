@@ -8,7 +8,7 @@ Originally created by **Riekelt**; maintained by **SpeedyFolf**.
 
 - [Node.js](https://nodejs.org/) (LTS recommended)
 - A Twitch account for the bot
-- An OAuth token for IRC (see [Twitch Chat & IRC](https://dev.twitch.tv/docs/chat/irc-authentication/) or a TMI token generator)
+- An IRC token from the [Twitch Token Generator](https://twitchtokengenerator.com/) (select the `chat:read` and `chat:edit` permissions)
 
 ## Setup
 
@@ -27,7 +27,7 @@ Originally created by **Riekelt**; maintained by **SpeedyFolf**.
    ```
 
    - `TWITCH_USER` — the bot’s Twitch login name (lowercase).
-   - `TWITCH_OAUTH` — your IRC password, usually prefixed with `oauth:`.
+   - `TWITCH_OAUTH` — the generator's Access Token, prefixed with `oauth:` (for example, `oauth:your_token_here`). Don't use the Refresh Token.
 
 4. Edit the channel list in `index.js` (`OPTIONS.channels`) so the bot joins the channels you want. Add or remove entries as needed (e.g. `"#yourchannel"`).
 

@@ -166,7 +166,7 @@ const OPTIONS = {
 	},
 	identity: {
 		username: process.env.TWITCH_USER,
-		/* Get password from https://twitchapps.com/tmi */
+		/* Get an IRC token: https://twitchtokengenerator.com (chat:read + chat:edit) */
 		password: process.env.TWITCH_OAUTH,
 	},
 	channels: [
