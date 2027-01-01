@@ -126,6 +126,7 @@ var gtasadefile = "./lines/Rockstar/GTASADE.txt";
 var gtatbogtfile = "./lines/Rockstar/GTATBOGT.txt";
 var gtatladfile = "./lines/Rockstar/GTATLAD.txt";
 var gtavfile = "./lines/Rockstar/GTAV.txt";
+var gtavifile = "./lines/Rockstar/GTAVI.txt";
 var gtavcfile = "./lines/Rockstar/GTAVC.txt";
 var gtavcdefile = "./lines/Rockstar/GTAVCDE.txt";
 var gtavcsfile = "./lines/Rockstar/GTAVCS.txt";
@@ -171,9 +172,10 @@ const OPTIONS = {
 	},
 	channels: [
 		"#123robot", "#akumatie", "#aminecrafter101", "#carelessgrin", "#droosy",
-		"#formidiblethunder", "#iamsimondiamond", "#lotsofs", "#lucianisacat",
-		"#marshalltherealcarry1", "#misterfolg", "#pizzafourlife", "#pizzaivbot",
-		"#pizzaivlife", "#speedyfolf", "#speedyfusky", "#wolfbloxer06", "#wuzicz", "#zazzah_"
+		"#formidiblethunder", "#iamsimondiamond", "#joshimuznonstop", "#lotsofs",
+		"#lucianisacat", "#marshalltherealcarry1", "#misterfolg", "#pizzafourlife",
+		"#pizzaivbot", "#pizzaivlife", "#speedyfolf", "#speedyfusky", "#wolfbloxer06",
+		"#wuzicz", "#zazzah_"
 	],
 };
 
@@ -541,6 +543,11 @@ function readMessages(channel, user, message, self) {
 		case "!gta5":
 		case "!gtafive":
 			readTheFile(channel, gtavfile);
+			break;
+		case "!gtavi":
+		case "!gta6":
+		case "!gtasix":
+			readTheFile(channel, gtavifile);
 			break;
 		case "!gtavc":
 		case "!gtavicecity":
