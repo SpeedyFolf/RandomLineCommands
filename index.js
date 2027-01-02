@@ -171,11 +171,11 @@ const OPTIONS = {
 		password: process.env.TWITCH_OAUTH,
 	},
 	channels: [
-		"#123robot", "#akumatie", "#aminecrafter101", "#carelessgrin", "#droosy",
-		"#formidiblethunder", "#iamsimondiamond", "#joshimuznonstop", "#lotsofs",
+		"#123robot", "#akumatie", "#aminecrafter101", "#carelessgrin",
+		"#droosy", "#formidiblethunder", "#joshimuznonstop", "#lotsofs",
 		"#lucianisacat", "#marshalltherealcarry1", "#misterfolg", "#pizzafourlife",
-		"#pizzaivbot", "#pizzaivlife", "#speedyfolf", "#speedyfusky", "#wolfbloxer06",
-		"#wuzicz", "#zazzah_"
+		"#pizzaivbot", "#pizzaivlife", "#speedyfolf", "#speedyfusky",
+		"#ushiromiyaevaa", "#wolfbloxer06", "#wuzicz", "#zazzah_"
 	],
 };
 
